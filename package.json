@@ -1,0 +1,40 @@
+{
+  "name": "starkfi-agent-skills",
+  "version": "1.0.0",
+  "description": "Agent skills and one-command setup for StarkFi MCP (Cursor, Claude Desktop, Claude Code)",
+  "type": "module",
+  "bin": {
+    "starkfi-agent-skills": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "scripts",
+    "agent-skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "starkfi",
+    "cursor",
+    "agent-skills",
+    "mcp",
+    "claude",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/starkfi-io/starkfi-mcp-agent.git"
+  },
+  "homepage": "https://github.com/starkfi-io/starkfi-mcp-agent#readme",
+  "bugs": {
+    "url": "https://github.com/starkfi-io/starkfi-mcp-agent/issues"
+  },
+  "scripts": {
+    "postinstall": "node scripts/postinstall.mjs",
+    "setup": "node bin/cli.mjs setup"
+  }
+}
